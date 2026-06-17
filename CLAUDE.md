@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-SVG2PUG is a React/TypeScript web app that converts SVG/HTML to PUG (formerly Jade) template syntax with live bidirectional editing. It features Monaco Editor, multi-file tabs, SVGO optimization, and live preview. Deployed to GitHub Pages at https://vb-banners.github.io/svg2pug/
+SVG2PUG is a React/TypeScript web app that converts SVG/HTML to PUG (formerly Jade) template syntax with live bidirectional editing. It features Monaco Editor, multi-file tabs, SVGO optimization, and live preview. Deployed to GitHub Pages at https://bahmetdev.github.io/svg2pug/
 
 ## Commands
 

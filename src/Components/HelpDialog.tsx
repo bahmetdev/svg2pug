@@ -104,12 +104,12 @@ export const HelpDialog: React.FC<HelpDialogProps> = ({ isOpen, onClose }) => {
           <section>
             <h3 className="text-lg font-semibold mb-3">Repository</h3>
             <a
-              href="https://github.com/vb-banners/html2pug"
+              href="https://github.com/bahmetdev/html2pug"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-primary hover:underline"
             >
-              github.com/vb-banners/html2pug
+              github.com/bahmetdev/html2pug
             </a>
           </section>
 

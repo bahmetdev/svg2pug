@@ -421,4 +421,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-For more information, visit the [GitHub repository](https://github.com/vb-banners/html2pug).
+For more information, visit the [GitHub repository](https://github.com/bahmetdev/html2pug).

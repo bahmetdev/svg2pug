@@ -54,13 +54,13 @@ A real-time online converter that transforms SVG code into PUG (formerly Jade) t
 
 ## 🚀 Demo
 
-Visit the live demo at: [https://vb-banners.github.io/svg2pug/](https://vb-banners.github.io/svg2pug/)
+Visit the live demo at: [https://bahmetdev.github.io/svg2pug/](https://bahmetdev.github.io/svg2pug/)
 
 ## 📦 Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/vb-banners/svg2pug.git
+git clone https://github.com/bahmetdev/svg2pug.git
 
 # Navigate to the project directory
 cd svg2pug
@@ -210,4 +210,4 @@ Special thanks to the original authors and contributors of these projects.
 
 ## 📧 Contact
 
-For issues and questions, please use the [GitHub Issues](https://github.com/vb-banners/html2pug/issues) page.
+For issues and questions, please use the [GitHub Issues](https://github.com/bahmetdev/html2pug/issues) page.
